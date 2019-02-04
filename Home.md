@@ -1,6 +1,6 @@
 Welcome to the ProjectX wiki!
 
-Definitions
+[Definitions](https://github.com/GeoffCoop/ProjectX/wiki/Definitions)
 
 [Areas and Directors](https://github.com/GeoffCoop/ProjectX/wiki/Areas-and-Directors)
 
