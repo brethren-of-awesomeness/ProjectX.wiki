@@ -2,8 +2,6 @@ Welcome to the ProjectX wiki!
 
 Definitions
 
-Directors
-
-Areas
+Areas and Directors
 
 Resources
