@@ -1,17 +1,17 @@
 ### # Production / Operations
 Director (and co): Kyle (Jake)
 
-# Code Structure
+### # Code Structure
 Director (and co): Cameron (Kyle)
 
-# UX
+### # UX
 Director (and co): Zach (Jake)
 
-# Balance and Mathemagics: 
+### # Balance and Mathemagics: 
 Director (and co): Shane (Kyle)
 
-# Art
+### # Art
 Director (and co): Jake (Noah)
 
-# Story
+### # Story
 Director (and co): Noah (Shane)
