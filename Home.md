@@ -4,4 +4,4 @@ Welcome to the ProjectX wiki!
 
 [Areas and Directors](https://github.com/GeoffCoop/ProjectX/wiki/Areas-and-Directors)
 
-Resources
+[Resources](https://github.com/brethren-of-awesomeness/ProjectX/wiki/Resources)
