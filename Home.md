@@ -1,4 +1,4 @@
-Welcome to the ProjectX wiki!
+# Welcome to the ProjectX wiki!
 
 [Definitions](https://github.com/GeoffCoop/ProjectX/wiki/Definitions)
 
