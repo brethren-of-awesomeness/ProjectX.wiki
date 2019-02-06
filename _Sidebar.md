@@ -1,7 +1,7 @@
 [Home](https://github.com/brethren-of-awesomeness/ProjectX/wiki)
 
-Definitions
+[Definitions](https://github.com/brethren-of-awesomeness/ProjectX/wiki/Definitions)
 
 Areas and Directors
 
-Resources
+[Resources](https://github.com/brethren-of-awesomeness/ProjectX/wiki/Resources)
