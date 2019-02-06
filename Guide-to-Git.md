@@ -1,7 +1,13 @@
-Git is both the simplest thing and the hardest thing to do at the same time. It's hard to explain, but easy to use.
+Git is both the simplest thing and the hardest thing to do at the same time. It's hard to explain, but easy to use. Git can be used through various GUIs, however, standard practice uses git through the command line interface (CLI) or shell. For windows that is cmd, for linux and mac its terminal. In order to use the commands listed in this guide, we assume you have a shell open and are located either in your local project file or the location where you want to store your local project files.
 
 #### Repositories
-A repository, or repo, is a code bank. Code is stored online on a server somewhere in github-land. It's purpose is to hold code and control users access all while providing convenient ways to keep users on the same page while working on various segments of the same project. Code is stored in various locations, I don't know exactly how github keeps their code, but this is the gist of what is important to know. The remote repository is hosted online. This is what everybody updates their code with. Code on your machine will not automatically keep up-to-date with code in the remote repo. This is done manually. The command (assuming git is installed in your machine, you have a command prompt open, and it is somewhere in your local repo) to _pull_ the files down is `git pull`. This will contact the remote repo, compare your files, and download the new files.
+A repository, or repo, is a code bank. Code is stored online on a server somewhere in github-land. It's purpose is to hold code and control users access all while providing convenient ways to keep users on the same page while working on various segments of the same project. You can imagine the code existing in two places, in two different repos. The remote repository is hosted online. This is what everybody updates their code with. Code on your machine, or your local repository, will not automatically keep up-to-date with code in the remote repo. This is done manually. The command (assuming git is installed in your machine, you have a command prompt open, and it is somewhere in your local repo) to _pull_ the files down is `git pull`. This will contact the remote repo, compare your files, and download the new files. If you have not yet cloned the repo, or you don't know anything about creating a repo, the next section should answer that.
+
+#### Initializing your Repository
+When you start a project, there are two ways to initialize a repository. One, you initialize on your local machine. We won't use that here, but for reference, the command is `git init`. The other way is to _clone_ an existing repository. This is what we will do in this project. The command we use is `git clone <url>` or for this particular project `git clone https://github.com/brethren-of-awesomeness/ProjectX.git`. This url can be found at the main github page under the green dropdown of Clone or Download. Doing this command:
+1. Creates a new folder (for this project it will be called ProjectX.
+2. Downloads a copy of the repository.
+3. Some other magic actions that deal with initialization and pushing code back up.
 
 #### Your Local Repository
 Your local repo is the root project folder on your machine and everything in it. _Pushing_ work up to the remote repo is a bit trickier than pulling it down (note and remember the words _push_ and _pull_). Your local repo has a couple different areas. First, just because a file exists somewhere in the root project folder doesn't exactly mean it's part of the repo. If it was part of what you pulled from your `git pull`, then yes, it is part of the repository. However, if you create a new file/add artwork, sound files, etc. in the root folder, these files aren't tracked. They have to be _added_ to the repo. This, if you didn't guess is done by `git add <filename>` or `git add .` for everything. Sometimes files are generated when you make your repo work that you don't want to push up the the repo (because it would take too much space). This is put in a file called ".gitignore". Everything in that file will not be added when you use `git add .`
@@ -16,3 +22,18 @@ Well, good sir, what happens if John and Dave both pull at the same time, change
 
 #### Branches
 (Add info about branches here. I'm done for today.)
+
+#### Quick-Start Guide
+In order to get this repo on your machine make sure you have git installed. To verify this type `git --version` and some version info will print. Otherwise git is not properly set up on your machine. Contact Kyle or Cam for troubleshooting, as this probably has to do with your local filepath. If git is properly installed, we can follow this guide to get started, and make your first change to the remote repository. Make sure your current working directory is where you want to store your files. For example, I open cmd and I see I am in directory C:/Users/Kyle, but I want these files to exist in My Documents. I would type cd `./Documents` for change directory [currentpath]/Documents. I am then located in C:/Users/Kyle/Documents and I am ready to start this process.
+1. `git clone` This will download and install the repo to your local machine and do a lot of initialization on the repo.
+2. `git checkout develop` Move to the develop branch so we don't pollute Master.
+3. Modify or add files. Modify new.txt, as it's only purpose is literally to teach people about git. It will be removed at some point.
+4. `git add .` or `git add new.txt` This will stage your files and prepare them to be commited.
+5. `git commit -m "{your message}"` This creates a commit and prepares it to be pushed up to the remote repository.
+6. `git push` This sends your code up to the remote repository where it can now be accessed and used by others.
+
+*Special not about `git push`. Errors or warnings may come up.
+1. No configured push destination. To solve: `git remote add origin <url>` where url is the git repository url as explained in Initializing your Repository.
+2. No configured username and email. This one is just a warning, but annoying nonetheless. To get rid of it (you should probably do this anyway)
+* `git config --global user.name <Your username>`
+* `git config --global user.email <your email>`
