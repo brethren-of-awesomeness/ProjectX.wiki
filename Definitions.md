@@ -1,64 +1,58 @@
+### General
 Genre: Fantasy
 
-Platform: Browser or Application
+Platform: Browser
 
-Gameflow: Freeworld with main campaign and possibly side quests
+Gameflow: Freeworld with main campaign and side quests
 
-Game Focus: Adventure over Combat
+Game Focus: Adventure and Combat
 
-Features we would like to add: Fighting Theiving Questing Dungeon Crawling Puzzle Solving and many, many more.
+Real time combat.
 
-Most likely solo
 
-Real time combat as opposed to turn based.
+### Character
+
+Solo (single character)
 
 Character creation is likely to follow a class path, potentially large skill trees
 
 Stats used may include:
 
-Health
+* Health
+* Mana
+* Strength
+* Agility/Dexterity
+* Intelligence
+* Charisma (or eq. social attribute)
+* Speed (maybe)
 
-Mana
+Leveling and growth are TBD
 
-Strength
+Health will appear as hit points, though a healhbar from health points is a simple addition.
 
-Agility/Dexterity
+Inventory capacity will be realistic, meaning weight and size will be important for items
 
-Intelligence
-
-Charisma (or eq. social attribute)
-
-Speed
-
-Growth will be important, but we will probably make leveling fairly slow with great benefits.
-
+### Items
 Items can be found and purchased, and potentially upgraded, consumed, dropped as loot, and maybe crafted and broken.
 
 Money will be around, but never enough to solve all your woes.
 
-Items will include
+Equipment will include
 
-Head
-
-Chest
-
-Hands
-
-1-2 rings
-
-Legs
-
-Boots
-
-and possibly belts and trinkets/totems
+* Head
+* Chest
+* Hands
+* 1-2 rings
+* Legs
+* Boots
+* and possibly belts and trinkets/totems/bauble
 
 Armour will boost your characters toughness, and heavier armour will come with drawbacks. Discussion will follow for details.
 
 Ammunition is likely to be in play this game.
 
-Health will appear as hit points, though a healhbar from health points is a simple addition.
-
-Inventory capacity will be realistic, meaning weight and size will be important for items
+### TBD
+Features we would like to add: Fighting Theiving Questing Dungeon Crawling Puzzle Solving and many, many more.
 
 Discussion to follow on travel and movement, though it seems likely to have an interconnected map (more than one way to access many places) with fast travel available as the game goes on.
 
