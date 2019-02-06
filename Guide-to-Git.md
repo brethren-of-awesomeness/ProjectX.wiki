@@ -32,7 +32,7 @@ In order to get this repo on your machine make sure you have git installed. To v
 5. `git commit -m "{your message}"` This creates a commit and prepares it to be pushed up to the remote repository.
 6. `git push` This sends your code up to the remote repository where it can now be accessed and used by others.
 
-*Special not about `git push`. Errors or warnings may come up.
+*Special note about `git push`. Errors or warnings may come up.
 1. No configured push destination. To solve: `git remote add origin <url>` where url is the git repository url as explained in Initializing your Repository.
 2. No configured username and email. This one is just a warning, but annoying nonetheless. To get rid of it (you should probably do this anyway)
 * `git config --global user.name <Your username>`
