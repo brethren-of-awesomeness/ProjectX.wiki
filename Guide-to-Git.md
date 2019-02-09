@@ -21,7 +21,33 @@ Once commited, your basically set. The final step is an easy `git push` which wi
 Well, good sir, what happens if John and Dave both pull at the same time, change the same code, and both push. What then, good sir? Well, good sir has an answer for you. It is called a merge conflict, and it is hell on earth. Well it's not that bad, but it does suck. Basically it asks you to go line by line and ask which one you want to keep. Don't let this happen, but if you do, it's okay, it's just a pain to fix. Contact Kyle or google the crap out of it. Merge conflicts have led to more than one firing, I'm sure. However, a good point raised, this is why we frequently use *branches* to keep code separated.
 
 #### Branches
-(Add info about branches here. I'm done for today.)
+Branches are the convenient way to work on different parts of code at the same time. In general the flow of a git project works with features. For this game, say, someone may be working on character movement and abilities while someone else is working on enemy reaction. These pieces of logic will exist in entirely different places of the code structure. They are also different _features_, and therefore live on different branches. When the code for the feature is finished it is merged back to its original branch. A main file may be modified slightly to import your added logic and call your functions, but in most cases features will not modify the _same line of code_. Merge conflicts happen not when the same files are modified, but when the same line within the same file is modified.
+
+In the git structure we will use, there are a few rules to consider: 
+
+First, is that nothing is merged when it doesn't work. If you have a feature, until it works on your machine you do not merge it. You can push it, pull it, do whatever on your branch, but while it is not working, it is not a part of it's bigger piece.
+
+Second, master is sacred. The master branch should hardly ever be used to push and pull code, any only fully functioning, well tested code should be part of it. It has been used for learning purposes thus far, and considering at that point we were not far in the project it didn't matter, but once work is split up, master is sacred and must not be touched by one individual alone. 
+
+Develop is pulled from master and is the medium between work and working. Feature branches are made from develop. It's the central hub in our train station of creation. Everything (save master) is branched from and merged back to develop. Anything merged back to develop should be working in it's own right. If I were working on a feature for a meteor storm, and I implemented a mage spell with all animation, math, timing, etc, I would test it, make sure it damaged correctly, animated correctly, I couldn't move if I'm supposed to be channeling, etc. If everything works, it is merged up. If we later find that the game breaks if that mage is damaged mid spell, a bug-fix branch can be created to mend the problem.
+
+Feature branches should be made somewhat frequently, but should never target the same pieces of code. We will try our best to log tasks to keep us on track, but if any current feature branches seem like they will be coding the same thing you are, raise the issue during a meeting.
+
+Git instructions for branches are:
+* `git checkout -b <name>` This will create a new branch called <name>. A good name is something like `feature_inventory_art`. Be verbose as `art` says some about what it's doing, but isn't specific as to feature or bug, doesn't specify what art, and could potentially lock people out from working on any other art at the time to avoid any merge conflicts. NOTE: the first time you push, the branch will not exist in the remote repo, so you will need to put it there. The command to do that, and to make your pushes push to that branch is `git push --set-upstream origin <name>`.
+* `git branch` This will see what branch you are currently on as well as what branches are available on your machine.
+* `git checkout <name>` This change your local repo to match the branch <name>, i.e. you have checked that branch out, hiding new files, adding others that only exist in that repo.
+* `git merge <name>` This will merge branch <name> to it's parent directory and must be done from the parent directory. 
+* `git branch -d <name>` This will remove the branch <name>. This is done when the feature is complete and has been merged.
+
+For example, the full life of a branch "feaure_specific_thing", the command order would be:
+1. `git checkout -b feature_specific_thing` 
+2. Modify/Add files 
+3. git add / commit 
+4. `git push --set-upstream origin feature_specific_thing` 
+5. `git branch develop` 
+6. `git merge feature_specific_thing` 
+7. `git branch -d feature_specific_thing`
 
 #### Quick-Start Guide
 In order to get this repo on your machine make sure you have git installed. To verify this type `git --version` and some version info will print. Otherwise git is not properly set up on your machine. Contact Kyle or Cam for troubleshooting, as this probably has to do with your local filepath. If git is properly installed, we can follow this guide to get started, and make your first change to the remote repository. Make sure your current working directory is where you want to store your files. For example, I open cmd and I see I am in directory C:/Users/Kyle, but I want these files to exist in My Documents. I would type cd `./Documents` for change directory [currentpath]/Documents. I am then located in C:/Users/Kyle/Documents and I am ready to start this process.
